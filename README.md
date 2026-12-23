@@ -7,7 +7,7 @@ Konusu: Programlama laboratuvarlarında bazı öğrenciler, ne yapacaklarını b
 
 Amacı: Laboratuvarda eğitmen aynı anda herkesin ekranını izleyemez ve çoğunlukla el kaldıran öğrenciye yönelir. "Uzun süredir kodda ilerleme yok" bilgisi de tek başına yeterli değildir, çünkü ilerlemeyen öğrenci takılmış olabileceği gibi düşünerek de çalışıyor olabilir. Projenin amacı, öğrencinin davranış ve yüz hareketlerinden yapay zekâ desteğiyle çıkarılan, eğitmenin sınıfta da görebileceği işaretlerin, takılan öğrenciyi düşünen öğrenciden yalnızca süreye dayanan kurala göre daha iyi ayırt edip edemediğini sınamaktır. Bu işaretler duygu tanısı olarak değil, gözlenebilir hareketler olarak ele alınmaktadır.
 
-Diğer Çalışmalardan Farkı: Önceki çalışmalar takılan öğrenciyi ya yalnızca kod kayıtlarındaki ilerlemesiz süreye bakarak ya da nabız sensörü gibi ek cihazlarla belirlemeye çalışmıştır. Öğrencinin takılıp takılmadığına da çoğunlukla dışarıdan bir araştırmacı veya uzman karar vermiştir. Bu projede dört temel fark vardır:
+Diğer Çalışmalardan Farkı: Önceki çalışmalar takılan öğrenciyi ya yalnızca kod kayıtlarındaki ilerlemesiz süreye bakarak ya da nabız sensörü gibi ek cihazlarla belirlemeye çalışmıştır. Öğrencinin takılıp takılmadığına da çoğunlukla dışarıdan bir araştırmacı veya uzman karar vermiştir.
 
 Öğrencinin o anki durumunu öğrencinin kendisi bildirir (ders sonu görev bazlı form).
 Hiçbir ek cihaz gerekmez; öğrencinin kendi dizüstü bilgisayarı yeterlidir.
